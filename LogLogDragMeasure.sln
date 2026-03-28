@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34928.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LogLogDragMeasure", "LogLogDragMeasure.csproj", "{E5F6A7B8-C9D0-1234-EFAB-456789012345}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5F6A7B8-C9D0-1234-EFAB-456789012345}.Debug|x64.ActiveCfg = Debug|x64
+		{E5F6A7B8-C9D0-1234-EFAB-456789012345}.Debug|x64.Build.0 = Debug|x64
+		{E5F6A7B8-C9D0-1234-EFAB-456789012345}.Release|x64.ActiveCfg = Release|x64
+		{E5F6A7B8-C9D0-1234-EFAB-456789012345}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6A7B8C9-D0E1-2345-FABC-567890123456}
+	EndGlobalSection
+EndGlobal
